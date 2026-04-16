@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="API(main)/API(main).csproj" />
+  <Project Path="app/app.csproj" />
+  <Project Path="Domain/Domain.csproj" />
+  <Project Path="infrastucther/infrastucther.csproj" />
+</Solution>
